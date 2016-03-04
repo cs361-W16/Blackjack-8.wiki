@@ -1,5 +1,8 @@
-Prototype of the [Standard](http://i.imgur.com/lQQUrzv.jpg) state
+Prototype of the Standard state:
+![standard](http://i.imgur.com/lQQUrzv.jpg)
 
-Prototype of the [Error](http://i.imgur.com/XwuflWO.jpg) state
+Prototype of the Error state:
+![Error](http://i.imgur.com/XwuflWO.jpg)
 
-Prototype of the [Blank](http://i.imgur.com/aD8TbzJ.jpg) state
+Prototype of the Blank state:
+![Blank](http://i.imgur.com/aD8TbzJ.jpg)
